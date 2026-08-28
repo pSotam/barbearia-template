@@ -15,8 +15,9 @@ const navigationLinks =
     document.querySelectorAll("nav a");
 
 
+
 /* =========================================================
-   HEADER ON SCROLL
+   HEADER SCROLL
    ========================================================= */
 
 function updateHeader() {
@@ -43,18 +44,24 @@ window.addEventListener(
 updateHeader();
 
 
+
 /* =========================================================
    MOBILE MENU
    ========================================================= */
 
-if (menuToggle && navigation) {
+if (
+    menuToggle &&
+    navigation
+) {
 
     menuToggle.addEventListener(
         "click",
         () => {
 
             const isOpen =
-                navigation.classList.toggle("active");
+                navigation.classList.toggle(
+                    "active"
+                );
 
 
             menuToggle.setAttribute(
@@ -68,26 +75,22 @@ if (menuToggle && navigation) {
 }
 
 
+
 /* =========================================================
-   CLOSE MENU AFTER CLICK
+   CLOSE MOBILE MENU
    ========================================================= */
 
-navigationLinks.forEach(link => {
+navigationLinks.forEach(
+    link => {
 
-    link.addEventListener(
-        "click",
-        () => {
-
-            if (navigation) {
+        link.addEventListener(
+            "click",
+            () => {
 
                 navigation.classList.remove(
                     "active"
                 );
 
-            }
-
-
-            if (menuToggle) {
 
                 menuToggle.setAttribute(
                     "aria-expanded",
@@ -95,11 +98,11 @@ navigationLinks.forEach(link => {
                 );
 
             }
+        );
 
-        }
-    );
+    }
+);
 
-});
 
 
 /* =========================================================
@@ -118,6 +121,7 @@ if (year) {
 }
 
 
+
 /* =========================================================
    SMOOTH SCROLL
    ========================================================= */
@@ -128,42 +132,52 @@ const internalLinks =
     );
 
 
-internalLinks.forEach(link => {
+internalLinks.forEach(
+    link => {
 
-    link.addEventListener(
-        "click",
-        event => {
+        link.addEventListener(
+            "click",
+            event => {
 
-            const targetId =
-                link.getAttribute("href");
+                const targetId =
+                    link.getAttribute(
+                        "href"
+                    );
 
 
-            if (
-                !targetId ||
-                targetId === "#"
-            ) {
-                return;
+                if (
+                    !targetId ||
+                    targetId === "#"
+                ) {
+
+                    return;
+
+                }
+
+
+                const target =
+                    document.querySelector(
+                        targetId
+                    );
+
+
+                if (!target) {
+
+                    return;
+
+                }
+
+
+                event.preventDefault();
+
+
+                target.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
             }
+        );
 
-
-            const target =
-                document.querySelector(targetId);
-
-
-            if (!target) {
-                return;
-            }
-
-
-            event.preventDefault();
-
-
-            target.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-
-        }
-    );
-
-});
+    }
+);

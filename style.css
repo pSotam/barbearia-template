@@ -16,7 +16,7 @@
 
     --yellow: #d6a419;
 
-    --border: #2a2a2a;
+    --border: #292929;
 
     --font-main: "Montserrat", sans-serif;
     --font-title: "Bebas Neue", sans-serif;
@@ -43,7 +43,8 @@
 html {
 
     scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+
+    scroll-padding-top: 85px;
 
 }
 
@@ -51,9 +52,12 @@ html {
 body {
 
     background: var(--black);
+
     color: var(--white);
 
     font-family: var(--font-main);
+
+    line-height: 1.6;
 
     overflow-x: hidden;
 
@@ -89,7 +93,7 @@ button {
 
 
 /* =========================================================
-   GLOBAL
+   CONTAINER
    ========================================================= */
 
 .container {
@@ -104,9 +108,22 @@ button {
 }
 
 
+/* =========================================================
+   SECTIONS
+   ========================================================= */
+
 .section {
 
     padding: 120px 0;
+
+}
+
+
+.section-heading {
+
+    max-width: 720px;
+
+    margin-bottom: 65px;
 
 }
 
@@ -120,18 +137,10 @@ button {
     color: var(--red);
 
     font-size: 11px;
+
     font-weight: 700;
 
     letter-spacing: 2px;
-
-}
-
-
-.section-heading {
-
-    max-width: 700px;
-
-    margin-bottom: 65px;
 
 }
 
@@ -142,7 +151,11 @@ button {
 
     font-family: var(--font-title);
 
-    font-size: clamp(52px, 7vw, 92px);
+    font-size: clamp(
+        52px,
+        7vw,
+        92px
+    );
 
     font-weight: normal;
 
@@ -189,8 +202,8 @@ button {
 
     display: inline-flex;
 
-    justify-content: center;
     align-items: center;
+    justify-content: center;
 
     gap: 20px;
 
@@ -199,6 +212,7 @@ button {
     padding: 0 25px;
 
     font-size: 11px;
+
     font-weight: 700;
 
     letter-spacing: 1px;
@@ -221,6 +235,7 @@ button {
 .button-primary {
 
     background: var(--red);
+
     color: var(--white);
 
 }
@@ -235,7 +250,12 @@ button {
 
 .button-outline {
 
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    border: 1px solid rgba(
+        255,
+        255,
+        255,
+        0.35
+    );
 
     color: var(--white);
 
@@ -245,6 +265,7 @@ button {
 .button-outline:hover {
 
     background: var(--white);
+
     color: var(--black);
 
 }
@@ -253,7 +274,15 @@ button {
 .button-yellow {
 
     background: var(--yellow);
+
     color: var(--black);
+
+}
+
+
+.button-yellow:hover {
+
+    background: #e5b52a;
 
 }
 
@@ -269,9 +298,9 @@ header {
     top: 0;
     left: 0;
 
-    width: 100%;
-
     z-index: 1000;
+
+    width: 100%;
 
     border-bottom: 1px solid transparent;
 
@@ -284,7 +313,12 @@ header {
 
 header.scrolled {
 
-    background: rgba(8, 8, 8, 0.96);
+    background: rgba(
+        8,
+        8,
+        8,
+        0.96
+    );
 
     border-color: var(--border);
 
@@ -300,6 +334,7 @@ header.scrolled {
     display: flex;
 
     align-items: center;
+
     justify-content: space-between;
 
     gap: 30px;
@@ -316,6 +351,8 @@ header.scrolled {
     display: flex;
 
     flex-direction: column;
+
+    flex-shrink: 0;
 
     line-height: 0.9;
 
@@ -349,6 +386,7 @@ header.scrolled {
     color: var(--white-soft);
 
     font-size: 7px;
+
     font-weight: 700;
 
     letter-spacing: 4px;
@@ -357,7 +395,7 @@ header.scrolled {
 
 
 /* =========================================================
-   NAV
+   NAVIGATION
    ========================================================= */
 
 nav {
@@ -378,9 +416,8 @@ nav a {
     color: var(--white-soft);
 
     font-size: 11px;
-    font-weight: 600;
 
-    letter-spacing: 0.5px;
+    font-weight: 600;
 
     transition: color 0.2s ease;
 
@@ -420,18 +457,27 @@ nav a:hover::after {
 }
 
 
+/* =========================================================
+   HEADER BUTTON
+   ========================================================= */
+
 .header-button {
 
     padding: 12px 18px;
 
     background: var(--red);
 
+    color: var(--white);
+
     font-size: 10px;
+
     font-weight: 700;
 
     letter-spacing: 1px;
 
-    transition: background 0.2s ease;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
 
 }
 
@@ -439,13 +485,14 @@ nav a:hover::after {
 .header-button:hover {
 
     background: var(--white);
+
     color: var(--black);
 
 }
 
 
 /* =========================================================
-   MOBILE MENU
+   MOBILE MENU BUTTON
    ========================================================= */
 
 .menu-toggle {
@@ -477,8 +524,6 @@ nav a:hover::after {
 
     background: var(--white);
 
-    transition: transform 0.2s ease;
-
 }
 
 
@@ -507,6 +552,7 @@ nav a:hover::after {
         url("images/hero.jpg");
 
     background-position: center;
+
     background-size: cover;
 
 }
@@ -521,7 +567,7 @@ nav a:hover::after {
     background:
         linear-gradient(
             180deg,
-            rgba(0, 0, 0, 0.2),
+            rgba(0, 0, 0, 0.1),
             rgba(0, 0, 0, 0.65)
         );
 
@@ -559,6 +605,7 @@ nav a:hover::after {
     color: var(--white-soft);
 
     font-size: 10px;
+
     font-weight: 700;
 
     letter-spacing: 2px;
@@ -571,6 +618,8 @@ nav a:hover::after {
     width: 8px;
     height: 8px;
 
+    flex-shrink: 0;
+
     background: var(--red);
 
     transform: rotate(45deg);
@@ -580,11 +629,15 @@ nav a:hover::after {
 
 .hero h1 {
 
-    max-width: 750px;
+    max-width: 800px;
 
     font-family: var(--font-title);
 
-    font-size: clamp(75px, 11vw, 150px);
+    font-size: clamp(
+        75px,
+        11vw,
+        150px
+    );
 
     font-weight: normal;
 
@@ -640,6 +693,8 @@ nav a:hover::after {
 
     display: flex;
 
+    flex-wrap: wrap;
+
     gap: 45px;
 
     margin-top: 65px;
@@ -671,11 +726,10 @@ nav a:hover::after {
 
 .hero-info span {
 
-    margin-top: -2px;
-
     color: var(--white-soft);
 
     font-size: 8px;
+
     font-weight: 700;
 
     letter-spacing: 1px;
@@ -687,8 +741,8 @@ nav a:hover::after {
 
     position: absolute;
 
-    bottom: 35px;
     right: 40px;
+    bottom: 35px;
 
     z-index: 2;
 
@@ -710,8 +764,6 @@ nav a:hover::after {
 
 
 .scroll-indicator i {
-
-    display: block;
 
     width: 1px;
     height: 50px;
@@ -737,7 +789,7 @@ nav a:hover::after {
     display: grid;
 
     grid-template-columns:
-        repeat(4, 1fr);
+        repeat(4, minmax(0, 1fr));
 
     gap: 1px;
 
@@ -796,9 +848,11 @@ nav a:hover::after {
     padding: 5px 8px;
 
     background: var(--yellow);
+
     color: var(--black);
 
     font-size: 8px;
+
     font-weight: 700;
 
     letter-spacing: 1px;
@@ -840,7 +894,12 @@ nav a:hover::after {
 
 .featured-service .service-icon {
 
-    border-color: rgba(255, 255, 255, 0.3);
+    border-color: rgba(
+        255,
+        255,
+        255,
+        0.3
+    );
 
     color: var(--yellow);
 
@@ -877,8 +936,8 @@ nav a:hover::after {
 
     position: absolute;
 
-    bottom: 30px;
     left: 30px;
+    bottom: 30px;
 
     display: flex;
 
@@ -897,8 +956,6 @@ nav a:hover::after {
 
 
 .service-footer strong {
-
-    margin-top: 4px;
 
     color: var(--yellow);
 
@@ -920,12 +977,16 @@ nav a:hover::after {
     display: grid;
 
     grid-template-columns:
-        minmax(300px, 1fr)
-        minmax(300px, 1fr);
+        minmax(0, 1fr)
+        minmax(0, 1fr);
 
     align-items: center;
 
-    gap: clamp(60px, 9vw, 130px);
+    gap: clamp(
+        60px,
+        9vw,
+        130px
+    );
 
 }
 
@@ -1003,6 +1064,7 @@ nav a:hover::after {
 .experience-box span {
 
     font-size: 9px;
+
     font-weight: 700;
 
     line-height: 1.5;
@@ -1057,6 +1119,8 @@ nav a:hover::after {
     width: 22px;
     height: 22px;
 
+    flex-shrink: 0;
+
     background: var(--red);
 
     font-size: 11px;
@@ -1087,9 +1151,8 @@ nav a:hover::after {
 
     border-bottom: 1px solid var(--red);
 
-    color: var(--white);
-
     font-size: 10px;
+
     font-weight: 700;
 
     letter-spacing: 1px;
@@ -1124,8 +1187,9 @@ nav a:hover::after {
     display: flex;
 
     align-items: center;
-
     justify-content: center;
+
+    flex-wrap: wrap;
 
     gap: 25px;
 
@@ -1139,13 +1203,15 @@ nav a:hover::after {
 
     font-family: var(--font-title);
 
-    font-size: clamp(38px, 6vw, 80px);
+    font-size: clamp(
+        38px,
+        6vw,
+        80px
+    );
 
     font-weight: normal;
 
     line-height: 1;
-
-    letter-spacing: 1px;
 
 }
 
@@ -1166,7 +1232,7 @@ nav a:hover::after {
     display: grid;
 
     grid-template-columns:
-        repeat(4, 1fr);
+        repeat(4, minmax(0, 1fr));
 
     grid-auto-rows: 240px;
 
@@ -1203,6 +1269,7 @@ nav a:hover::after {
 .gallery-large {
 
     grid-column: span 2;
+
     grid-row: span 2;
 
 }
@@ -1242,7 +1309,7 @@ nav a:hover::after {
     display: grid;
 
     grid-template-columns:
-        repeat(3, 1fr);
+        repeat(3, minmax(0, 1fr));
 
     gap: 20px;
 
@@ -1305,6 +1372,8 @@ nav a:hover::after {
     width: 40px;
     height: 40px;
 
+    flex-shrink: 0;
+
     border-radius: 50%;
 
     background: var(--red);
@@ -1334,8 +1403,6 @@ nav a:hover::after {
 
 .review-author span {
 
-    margin-top: 2px;
-
     color: var(--white-soft);
 
     font-size: 9px;
@@ -1348,8 +1415,6 @@ nav a:hover::after {
    ========================================================= */
 
 .booking-section {
-
-    position: relative;
 
     min-height: 620px;
 
@@ -1367,16 +1432,13 @@ nav a:hover::after {
         url("images/booking.jpg");
 
     background-position: center;
+
     background-size: cover;
 
 }
 
 
 .booking-container {
-
-    position: relative;
-
-    z-index: 2;
 
     max-width: 850px;
 
@@ -1385,7 +1447,11 @@ nav a:hover::after {
 
 .booking-container h2 {
 
-    font-size: clamp(60px, 9vw, 120px);
+    font-size: clamp(
+        60px,
+        9vw,
+        120px
+    );
 
 }
 
@@ -1414,7 +1480,7 @@ nav a:hover::after {
     display: grid;
 
     grid-template-columns:
-        repeat(3, 1fr);
+        repeat(3, minmax(0, 1fr));
 
     border-top: 1px solid var(--border);
 
@@ -1430,6 +1496,7 @@ nav a:hover::after {
     padding: 35px;
 
     border-right: 1px solid var(--border);
+
     border-bottom: 1px solid var(--border);
 
 }
@@ -1440,6 +1507,7 @@ nav a:hover::after {
     color: var(--red);
 
     font-size: 9px;
+
     font-weight: 700;
 
     letter-spacing: 2px;
@@ -1485,9 +1553,8 @@ nav a:hover::after {
 
     border-bottom: 1px solid var(--yellow);
 
-    color: var(--white);
-
     font-size: 9px;
+
     font-weight: 700;
 
     letter-spacing: 1px;
@@ -1515,6 +1582,7 @@ footer {
     display: flex;
 
     align-items: center;
+
     justify-content: space-between;
 
     gap: 30px;
@@ -1565,13 +1633,6 @@ footer a {
 }
 
 
-footer a {
-
-    transition: color 0.2s ease;
-
-}
-
-
 footer a:hover {
 
     color: var(--red);
@@ -1615,8 +1676,7 @@ footer a:hover {
         rgba(0, 0, 0, 0.4);
 
     transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+        transform 0.2s ease;
 
 }
 
@@ -1632,7 +1692,8 @@ footer a:hover {
    TABLET
    ========================================================= */
 
-@media (max-width: 1000px) {
+@media (max-width: 1050px) {
+
 
     nav {
 
@@ -1641,10 +1702,17 @@ footer a:hover {
     }
 
 
+    .header-button {
+
+        padding: 10px 14px;
+
+    }
+
+
     .services-grid {
 
         grid-template-columns:
-            repeat(2, 1fr);
+            repeat(2, minmax(0, 1fr));
 
     }
 
@@ -1652,7 +1720,7 @@ footer a:hover {
     .reviews-grid {
 
         grid-template-columns:
-            1fr 1fr;
+            repeat(2, minmax(0, 1fr));
 
     }
 
@@ -1666,57 +1734,24 @@ footer a:hover {
 
     .about-container {
 
-        grid-template-columns: 1fr;
+        gap: 60px;
 
     }
 
-
-    .about-images {
-
-        max-width: 650px;
-
-    }
 
 }
 
 
 /* =========================================================
-   MOBILE
+   TABLET / SMALL NOTEBOOK
    ========================================================= */
 
-@media (max-width: 700px) {
+@media (max-width: 850px) {
 
-    .container {
-
-        width: min(
-            100% - 30px,
-            var(--container)
-        );
-
-    }
-
-
-    .section {
-
-        padding: 85px 0;
-
-    }
-
-
-    /* HEADER */
 
     .header-container {
 
-        min-height: 70px;
-
-    }
-
-
-    .menu-toggle {
-
-        display: block;
-
-        order: 3;
+        min-height: 72px;
 
     }
 
@@ -1728,11 +1763,18 @@ footer a:hover {
     }
 
 
+    .menu-toggle {
+
+        display: block;
+
+    }
+
+
     nav {
 
         position: absolute;
 
-        top: 70px;
+        top: 72px;
         left: 0;
 
         width: 100%;
@@ -1741,11 +1783,11 @@ footer a:hover {
 
         flex-direction: column;
 
-        align-items: flex-start;
+        align-items: stretch;
 
         gap: 0;
 
-        padding: 15px;
+        padding: 10px 20px 20px;
 
         background: var(--black);
 
@@ -1763,9 +1805,7 @@ footer a:hover {
 
     nav a {
 
-        width: 100%;
-
-        padding: 15px 0;
+        padding: 14px 0;
 
         border-bottom: 1px solid var(--border);
 
@@ -1779,20 +1819,163 @@ footer a:hover {
     }
 
 
-    /* HERO */
-
     .hero {
 
         min-height: 850px;
 
-        background-position: 60% center;
+    }
+
+
+    .about-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .about-images {
+
+        width: 100%;
+
+        max-width: 650px;
+
+        margin: 0 auto;
+
+    }
+
+
+    .contact-grid {
+
+        grid-template-columns:
+            1fr 1fr;
+
+    }
+
+
+    .contact-card:last-child {
+
+        grid-column: span 2;
+
+    }
+
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+
+    .container {
+
+        width: min(
+            calc(100% - 30px),
+            var(--container)
+        );
+
+    }
+
+
+    .section {
+
+        padding: 85px 0;
+
+    }
+
+
+    .section-heading {
+
+        margin-bottom: 45px;
+
+    }
+
+
+    .section-heading h2,
+    .about-content h2 {
+
+        font-size: clamp(
+            50px,
+            15vw,
+            70px
+        );
+
+    }
+
+
+    /* HERO */
+
+    .hero {
+
+        min-height: 800px;
+
+        background:
+            linear-gradient(
+                180deg,
+                rgba(0, 0, 0, 0.35),
+                rgba(0, 0, 0, 0.92)
+            ),
+            url("images/hero.jpg");
+
+        background-position: center;
+
+    }
+
+
+    .hero-content {
+
+        padding-top: 70px;
+
+    }
+
+
+    .hero-eyebrow {
+
+        font-size: 8px;
+
+        letter-spacing: 1.5px;
 
     }
 
 
     .hero h1 {
 
-        font-size: clamp(70px, 20vw, 105px);
+        font-size: clamp(
+            70px,
+            20vw,
+            105px
+        );
+
+        letter-spacing: 1px;
+
+    }
+
+
+    .hero-description {
+
+        margin-top: 25px;
+
+        font-size: 13px;
+
+    }
+
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        max-width: 320px;
+
+    }
+
+
+    .button {
+
+        width: 100%;
 
     }
 
@@ -1831,7 +2014,7 @@ footer a:hover {
 
     .service-card {
 
-        min-height: 330px;
+        min-height: 320px;
 
     }
 
@@ -1847,6 +2030,8 @@ footer a:hover {
 
     .about-image-main {
 
+        width: 80%;
+
         height: 400px;
 
     }
@@ -1854,19 +2039,48 @@ footer a:hover {
 
     .about-image-small {
 
+        width: 48%;
+
         height: 180px;
+
+        border-width: 7px;
 
     }
 
 
     .experience-box {
 
-        top: 60%;
+        top: 58%;
+
+        right: 3%;
+
+        padding: 15px;
+
+    }
+
+
+    .experience-box strong {
+
+        font-size: 45px;
+
+    }
+
+
+    .experience-box span {
+
+        font-size: 8px;
 
     }
 
 
     /* BANNER */
+
+    .banner {
+
+        padding: 55px 0;
+
+    }
+
 
     .banner-container {
 
@@ -1877,14 +2091,24 @@ footer a:hover {
     }
 
 
+    .banner p,
+    .banner strong {
+
+        font-size: 48px;
+
+    }
+
+
     /* GALLERY */
 
     .gallery-grid {
 
         grid-template-columns:
-            repeat(2, 1fr);
+            repeat(2, minmax(0, 1fr));
 
-        grid-auto-rows: 180px;
+        grid-auto-rows: 170px;
+
+        gap: 8px;
 
     }
 
@@ -1892,7 +2116,15 @@ footer a:hover {
     .gallery-large {
 
         grid-column: span 2;
+
         grid-row: span 2;
+
+    }
+
+
+    .gallery-wide {
+
+        grid-column: span 2;
 
     }
 
@@ -1913,6 +2145,40 @@ footer a:hover {
     }
 
 
+    .review-card {
+
+        padding: 25px;
+
+    }
+
+
+    /* BOOKING */
+
+    .booking-section {
+
+        min-height: 550px;
+
+    }
+
+
+    .booking-container h2 {
+
+        font-size: clamp(
+            55px,
+            16vw,
+            85px
+        );
+
+    }
+
+
+    .booking-container > p {
+
+        font-size: 13px;
+
+    }
+
+
     /* CONTACT */
 
     .contact-grid {
@@ -1922,9 +2188,18 @@ footer a:hover {
     }
 
 
+    .contact-card:last-child {
+
+        grid-column: auto;
+
+    }
+
+
     .contact-card {
 
-        min-height: 230px;
+        min-height: 220px;
+
+        padding: 25px;
 
     }
 
@@ -1937,6 +2212,22 @@ footer a:hover {
 
         align-items: flex-start;
 
+        gap: 20px;
+
+    }
+
+
+    /* WHATSAPP */
+
+    .whatsapp-button {
+
+        right: 18px;
+
+        bottom: 18px;
+
+        width: 50px;
+        height: 50px;
+
     }
 
 }
@@ -1948,11 +2239,31 @@ footer a:hover {
 
 @media (max-width: 400px) {
 
-    .hero-buttons {
 
-        flex-direction: column;
+    .container {
 
-        align-items: stretch;
+        width: calc(100% - 24px);
+
+    }
+
+
+    .section {
+
+        padding: 70px 0;
+
+    }
+
+
+    .hero {
+
+        min-height: 750px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 68px;
 
     }
 
@@ -1971,37 +2282,44 @@ footer a:hover {
     }
 
 
+    .hero-info span {
+
+        font-size: 7px;
+
+    }
+
+
     .about-images {
 
-        min-height: 410px;
+        min-height: 400px;
 
     }
 
 
     .about-image-main {
 
-        height: 340px;
+        height: 335px;
 
     }
 
 
     .about-image-small {
 
-        height: 150px;
+        height: 145px;
 
     }
 
 
     .experience-box {
 
-        padding: 12px;
+        padding: 10px;
 
     }
 
 
     .experience-box strong {
 
-        font-size: 40px;
+        font-size: 38px;
 
     }
 
@@ -2011,5 +2329,89 @@ footer a:hover {
         font-size: 7px;
 
     }
+
+
+    .gallery-grid {
+
+        grid-auto-rows: 145px;
+
+    }
+
+
+    .banner p,
+    .banner strong {
+
+        font-size: 42px;
+
+    }
+
+
+    .service-card {
+
+        min-height: 300px;
+
+        padding: 25px;
+
+    }
+
+
+    .service-footer {
+
+        left: 25px;
+
+        bottom: 25px;
+
+    }
+
+
+    .popular-tag {
+
+        top: 15px;
+
+        right: 15px;
+
+    }
+
+}
+
+
+/* =========================================================
+   TOUCH DEVICES
+   ========================================================= */
+
+@media (hover: none) {
+
+
+    .service-card:hover {
+
+        transform: none;
+
+        background: var(--black-soft);
+
+    }
+
+
+    .featured-service:hover {
+
+        background: var(--red);
+
+    }
+
+
+    .gallery-item:hover img {
+
+        transform: none;
+
+        filter: none;
+
+    }
+
+
+    .button:hover {
+
+        transform: none;
+
+    }
+
 
 }
