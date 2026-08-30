@@ -932,16 +932,25 @@ nav a:hover::after {
 }
 
 
+/* =========================================================
+   SERVICE FOOTER / PRICE
+   ========================================================= */
+
 .service-footer {
 
     position: absolute;
 
     left: 30px;
+    right: 30px;
     bottom: 30px;
 
     display: flex;
 
     flex-direction: column;
+
+    gap: 2px;
+
+    margin-top: 25px;
 
 }
 
@@ -951,6 +960,8 @@ nav a:hover::after {
     color: var(--white-soft);
 
     font-size: 9px;
+
+    line-height: 1.4;
 
 }
 
@@ -964,6 +975,8 @@ nav a:hover::after {
     font-size: 30px;
 
     font-weight: normal;
+
+    line-height: 1;
 
 }
 
@@ -1694,7 +1707,6 @@ footer a:hover {
 
 @media (max-width: 1050px) {
 
-
     nav {
 
         gap: 18px;
@@ -1739,6 +1751,17 @@ footer a:hover {
     }
 
 
+    /*
+     * Aumenta os cards porque agora existem
+     * apenas 2 por linha.
+     */
+
+    .service-card {
+
+        min-height: 390px;
+
+    }
+
 }
 
 
@@ -1747,7 +1770,6 @@ footer a:hover {
    ========================================================= */
 
 @media (max-width: 850px) {
-
 
     .header-container {
 
@@ -1859,6 +1881,37 @@ footer a:hover {
     }
 
 
+    /*
+     * Serviços continuam em duas colunas,
+     * mas ganham mais espaço vertical.
+     */
+
+    .service-card {
+
+        min-height: 400px;
+
+        padding: 30px;
+
+    }
+
+
+    .service-card h3 {
+
+        font-size: 36px;
+
+    }
+
+
+    .service-footer {
+
+        left: 30px;
+
+        right: 30px;
+
+        bottom: 30px;
+
+    }
+
 }
 
 
@@ -1867,7 +1920,6 @@ footer a:hover {
    ========================================================= */
 
 @media (max-width: 600px) {
-
 
     .container {
 
@@ -1905,7 +1957,9 @@ footer a:hover {
     }
 
 
-    /* HERO */
+    /* =====================================================
+       HERO
+       ===================================================== */
 
     .hero {
 
@@ -2003,7 +2057,9 @@ footer a:hover {
     }
 
 
-    /* SERVICES */
+    /* =====================================================
+       SERVICES
+       ===================================================== */
 
     .services-grid {
 
@@ -2014,12 +2070,89 @@ footer a:hover {
 
     .service-card {
 
-        min-height: 320px;
+        /*
+         * Importante:
+         * o card deixa de depender de uma altura
+         * muito pequena para acomodar o conteúdo.
+         */
+
+        min-height: 0;
+
+        padding: 30px;
+
+        display: flex;
+
+        flex-direction: column;
 
     }
 
 
-    /* ABOUT */
+    .service-card h3 {
+
+        font-size: 38px;
+
+    }
+
+
+    .service-card p {
+
+        max-width: 100%;
+
+        margin-bottom: 0;
+
+    }
+
+
+    /*
+     * O preço deixa de ficar "preso" no bottom
+     * e passa a acompanhar naturalmente o conteúdo.
+     */
+
+    .service-footer {
+
+        position: static;
+
+        left: auto;
+        right: auto;
+        bottom: auto;
+
+        margin-top: 30px;
+
+        gap: 3px;
+
+    }
+
+
+    .service-footer span {
+
+        font-size: 9px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .service-footer strong {
+
+        font-size: 34px;
+
+        line-height: 1;
+
+    }
+
+
+    .popular-tag {
+
+        top: 20px;
+
+        right: 20px;
+
+    }
+
+
+    /* =====================================================
+       ABOUT
+       ===================================================== */
 
     .about-images {
 
@@ -2073,7 +2206,9 @@ footer a:hover {
     }
 
 
-    /* BANNER */
+    /* =====================================================
+       BANNER
+       ===================================================== */
 
     .banner {
 
@@ -2099,7 +2234,9 @@ footer a:hover {
     }
 
 
-    /* GALLERY */
+    /* =====================================================
+       GALLERY
+       ===================================================== */
 
     .gallery-grid {
 
@@ -2129,7 +2266,9 @@ footer a:hover {
     }
 
 
-    /* REVIEWS */
+    /* =====================================================
+       REVIEWS
+       ===================================================== */
 
     .reviews-grid {
 
@@ -2152,7 +2291,9 @@ footer a:hover {
     }
 
 
-    /* BOOKING */
+    /* =====================================================
+       BOOKING
+       ===================================================== */
 
     .booking-section {
 
@@ -2179,7 +2320,9 @@ footer a:hover {
     }
 
 
-    /* CONTACT */
+    /* =====================================================
+       CONTACT
+       ===================================================== */
 
     .contact-grid {
 
@@ -2204,7 +2347,9 @@ footer a:hover {
     }
 
 
-    /* FOOTER */
+    /* =====================================================
+       FOOTER
+       ===================================================== */
 
     .footer-container {
 
@@ -2217,7 +2362,9 @@ footer a:hover {
     }
 
 
-    /* WHATSAPP */
+    /* =====================================================
+       WHATSAPP
+       ===================================================== */
 
     .whatsapp-button {
 
@@ -2238,7 +2385,6 @@ footer a:hover {
    ========================================================= */
 
 @media (max-width: 400px) {
-
 
     .container {
 
@@ -2348,18 +2494,30 @@ footer a:hover {
 
     .service-card {
 
-        min-height: 300px;
+        min-height: 0;
 
         padding: 25px;
 
     }
 
 
+    .service-card h3 {
+
+        font-size: 35px;
+
+    }
+
+
     .service-footer {
 
-        left: 25px;
+        margin-top: 25px;
 
-        bottom: 25px;
+    }
+
+
+    .service-footer strong {
+
+        font-size: 32px;
 
     }
 
@@ -2380,7 +2538,6 @@ footer a:hover {
    ========================================================= */
 
 @media (hover: none) {
-
 
     .service-card:hover {
 
@@ -2412,6 +2569,5 @@ footer a:hover {
         transform: none;
 
     }
-
 
 }
