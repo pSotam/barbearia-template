@@ -933,7 +933,7 @@ nav a:hover::after {
 
 
 /* =========================================================
-   SERVICE FOOTER / PRICE
+   SERVICE PRICE
    ========================================================= */
 
 .service-footer {
@@ -947,10 +947,6 @@ nav a:hover::after {
     display: flex;
 
     flex-direction: column;
-
-    gap: 2px;
-
-    margin-top: 25px;
 
 }
 
@@ -1751,11 +1747,6 @@ footer a:hover {
     }
 
 
-    /*
-     * Aumenta os cards porque agora existem
-     * apenas 2 por linha.
-     */
-
     .service-card {
 
         min-height: 390px;
@@ -1881,34 +1872,9 @@ footer a:hover {
     }
 
 
-    /*
-     * Serviços continuam em duas colunas,
-     * mas ganham mais espaço vertical.
-     */
-
     .service-card {
 
         min-height: 400px;
-
-        padding: 30px;
-
-    }
-
-
-    .service-card h3 {
-
-        font-size: 36px;
-
-    }
-
-
-    .service-footer {
-
-        left: 30px;
-
-        right: 30px;
-
-        bottom: 30px;
 
     }
 
@@ -1919,14 +1885,13 @@ footer a:hover {
    MOBILE
    ========================================================= */
 
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
 
     .container {
 
-        width: min(
-            calc(100% - 30px),
-            var(--container)
-        );
+        width: calc(100% - 30px);
+
+        max-width: none;
 
     }
 
@@ -2063,26 +2028,55 @@ footer a:hover {
 
     .services-grid {
 
+        display: grid;
+
         grid-template-columns: 1fr;
+
+        gap: 1px;
 
     }
 
 
+    /*
+     * IMPORTANTE:
+     *
+     * No mobile o card passa a ter altura automática.
+     * O conteúdo define a altura do card.
+     */
+
     .service-card {
 
-        /*
-         * Importante:
-         * o card deixa de depender de uma altura
-         * muito pequena para acomodar o conteúdo.
-         */
+        position: relative;
 
-        min-height: 0;
+        min-height: 0 !important;
+
+        height: auto !important;
 
         padding: 30px;
 
         display: flex;
 
         flex-direction: column;
+
+        justify-content: flex-start;
+
+        overflow: visible;
+
+    }
+
+
+    .service-number {
+
+        display: block;
+
+        margin-bottom: 0;
+
+    }
+
+
+    .service-icon {
+
+        margin: 35px 0 25px;
 
     }
 
@@ -2091,32 +2085,53 @@ footer a:hover {
 
         font-size: 38px;
 
+        line-height: 1;
+
     }
 
 
     .service-card p {
 
+        width: 100%;
+
         max-width: 100%;
 
+        margin-top: 12px;
+
         margin-bottom: 0;
+
+        font-size: 12px;
+
+        line-height: 1.8;
 
     }
 
 
     /*
-     * O preço deixa de ficar "preso" no bottom
-     * e passa a acompanhar naturalmente o conteúdo.
+     * CORREÇÃO PRINCIPAL
+     *
+     * O preço NÃO pode mais ser absoluto
+     * no celular.
      */
 
     .service-footer {
 
-        position: static;
+        position: static !important;
 
-        left: auto;
-        right: auto;
-        bottom: auto;
+        left: auto !important;
+        right: auto !important;
+        top: auto !important;
+        bottom: auto !important;
 
-        margin-top: 30px;
+        width: 100%;
+
+        display: flex;
+
+        flex-direction: column;
+
+        margin-top: 28px;
+
+        padding: 0;
 
         gap: 3px;
 
@@ -2125,16 +2140,32 @@ footer a:hover {
 
     .service-footer span {
 
+        display: block;
+
+        margin: 0;
+
+        color: var(--white-soft);
+
         font-size: 9px;
 
-        line-height: 1.5;
+        line-height: 1.4;
 
     }
 
 
     .service-footer strong {
 
-        font-size: 34px;
+        display: block;
+
+        margin: 0;
+
+        color: var(--yellow);
+
+        font-family: var(--font-title);
+
+        font-size: 36px;
+
+        font-weight: normal;
 
         line-height: 1;
 
@@ -2302,6 +2333,15 @@ footer a:hover {
     }
 
 
+    .booking-container {
+
+        width: 100%;
+
+        padding: 0 15px;
+
+    }
+
+
     .booking-container h2 {
 
         font-size: clamp(
@@ -2384,7 +2424,7 @@ footer a:hover {
    SMALL PHONES
    ========================================================= */
 
-@media (max-width: 400px) {
+@media screen and (max-width: 400px) {
 
     .container {
 
@@ -2435,6 +2475,66 @@ footer a:hover {
     }
 
 
+    /* =====================================================
+       SERVICES - SMALL PHONES
+       ===================================================== */
+
+    .service-card {
+
+        min-height: 0 !important;
+
+        height: auto !important;
+
+        padding: 25px;
+
+    }
+
+
+    .service-card h3 {
+
+        font-size: 35px;
+
+    }
+
+
+    .service-card p {
+
+        font-size: 12px;
+
+        line-height: 1.8;
+
+    }
+
+
+    .service-footer {
+
+        position: static !important;
+
+        margin-top: 25px;
+
+    }
+
+
+    .service-footer strong {
+
+        font-size: 32px;
+
+    }
+
+
+    .popular-tag {
+
+        top: 15px;
+
+        right: 15px;
+
+    }
+
+
+    /* =====================================================
+       ABOUT
+       ===================================================== */
+
     .about-images {
 
         min-height: 400px;
@@ -2477,6 +2577,10 @@ footer a:hover {
     }
 
 
+    /* =====================================================
+       GALLERY
+       ===================================================== */
+
     .gallery-grid {
 
         grid-auto-rows: 145px;
@@ -2484,49 +2588,14 @@ footer a:hover {
     }
 
 
+    /* =====================================================
+       BANNER
+       ===================================================== */
+
     .banner p,
     .banner strong {
 
         font-size: 42px;
-
-    }
-
-
-    .service-card {
-
-        min-height: 0;
-
-        padding: 25px;
-
-    }
-
-
-    .service-card h3 {
-
-        font-size: 35px;
-
-    }
-
-
-    .service-footer {
-
-        margin-top: 25px;
-
-    }
-
-
-    .service-footer strong {
-
-        font-size: 32px;
-
-    }
-
-
-    .popular-tag {
-
-        top: 15px;
-
-        right: 15px;
 
     }
 
