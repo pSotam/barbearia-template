@@ -136,7 +136,7 @@ button {
 
     color: var(--red);
 
-    font-size: 11px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -211,7 +211,7 @@ button {
 
     padding: 0 25px;
 
-    font-size: 11px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -385,7 +385,7 @@ header.scrolled {
 
     color: var(--white-soft);
 
-    font-size: 7px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -415,7 +415,7 @@ nav a {
 
     color: var(--white-soft);
 
-    font-size: 11px;
+    font-size: 12px;
 
     font-weight: 600;
 
@@ -469,7 +469,7 @@ nav a:hover::after {
 
     color: var(--white);
 
-    font-size: 10px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -604,7 +604,7 @@ nav a:hover::after {
 
     color: var(--white-soft);
 
-    font-size: 10px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -728,7 +728,7 @@ nav a:hover::after {
 
     color: var(--white-soft);
 
-    font-size: 8px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -754,7 +754,7 @@ nav a:hover::after {
 
     color: var(--white-soft);
 
-    font-size: 8px;
+    font-size: 12px;
 
     letter-spacing: 2px;
 
@@ -851,7 +851,7 @@ nav a:hover::after {
 
     color: var(--black);
 
-    font-size: 8px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -936,45 +936,13 @@ nav a:hover::after {
    SERVICE PRICE
    ========================================================= */
 
-.service-footer {
-
-    position: absolute;
-
-    left: 30px;
-    right: 30px;
-    bottom: 30px;
-
-    display: flex;
-
-    flex-direction: column;
-
-}
 
 
-.service-footer span {
-
-    color: var(--white-soft);
-
-    font-size: 9px;
-
-    line-height: 1.4;
-
-}
 
 
-.service-footer strong {
 
-    color: var(--yellow);
 
-    font-family: var(--font-title);
 
-    font-size: 30px;
-
-    font-weight: normal;
-
-    line-height: 1;
-
-}
 
 
 /* =========================================================
@@ -1072,7 +1040,7 @@ nav a:hover::after {
 
 .experience-box span {
 
-    font-size: 9px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -1132,7 +1100,7 @@ nav a:hover::after {
 
     background: var(--red);
 
-    font-size: 11px;
+    font-size: 12px;
 
 }
 
@@ -1160,7 +1128,7 @@ nav a:hover::after {
 
     border-bottom: 1px solid var(--red);
 
-    font-size: 10px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -1405,7 +1373,7 @@ nav a:hover::after {
 
 .review-author strong {
 
-    font-size: 11px;
+    font-size: 12px;
 
 }
 
@@ -1414,7 +1382,7 @@ nav a:hover::after {
 
     color: var(--white-soft);
 
-    font-size: 9px;
+    font-size: 12px;
 
 }
 
@@ -1515,7 +1483,7 @@ nav a:hover::after {
 
     color: var(--red);
 
-    font-size: 9px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -1562,7 +1530,7 @@ nav a:hover::after {
 
     border-bottom: 1px solid var(--yellow);
 
-    font-size: 9px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -1623,7 +1591,7 @@ footer {
 
     color: var(--white-soft);
 
-    font-size: 6px;
+    font-size: 12px;
 
     letter-spacing: 3px;
 
@@ -1635,7 +1603,7 @@ footer a {
 
     color: #777;
 
-    font-size: 8px;
+    font-size: 12px;
 
     letter-spacing: 1px;
 
@@ -1952,7 +1920,7 @@ footer a:hover {
 
     .hero-eyebrow {
 
-        font-size: 8px;
+        font-size: 12px;
 
         letter-spacing: 1.5px;
 
@@ -2114,62 +2082,13 @@ footer a:hover {
      * no celular.
      */
 
-    .service-footer {
-
-        position: static !important;
-
-        left: auto !important;
-        right: auto !important;
-        top: auto !important;
-        bottom: auto !important;
-
-        width: 100%;
-
-        display: flex;
-
-        flex-direction: column;
-
-        margin-top: 28px;
-
-        padding: 0;
-
-        gap: 3px;
-
-    }
+    
 
 
-    .service-footer span {
-
-        display: block;
-
-        margin: 0;
-
-        color: var(--white-soft);
-
-        font-size: 9px;
-
-        line-height: 1.4;
-
-    }
+    
 
 
-    .service-footer strong {
-
-        display: block;
-
-        margin: 0;
-
-        color: var(--yellow);
-
-        font-family: var(--font-title);
-
-        font-size: 36px;
-
-        font-weight: normal;
-
-        line-height: 1;
-
-    }
+    
 
 
     .popular-tag {
@@ -2232,7 +2151,7 @@ footer a:hover {
 
     .experience-box span {
 
-        font-size: 8px;
+        font-size: 12px;
 
     }
 
@@ -2470,7 +2389,7 @@ footer a:hover {
 
     .hero-info span {
 
-        font-size: 7px;
+        font-size: 12px;
 
     }
 
@@ -2506,20 +2425,10 @@ footer a:hover {
     }
 
 
-    .service-footer {
-
-        position: static !important;
-
-        margin-top: 25px;
-
-    }
+    
 
 
-    .service-footer strong {
-
-        font-size: 32px;
-
-    }
+    
 
 
     .popular-tag {
@@ -2572,7 +2481,7 @@ footer a:hover {
 
     .experience-box span {
 
-        font-size: 7px;
+        font-size: 12px;
 
     }
 
@@ -2639,4 +2548,26 @@ footer a:hover {
 
     }
 
+}
+/* correcoes-v1 */
+.service-card { display: flex; flex-direction: column; }
+.service-content { margin-bottom: 25px; }
+.service-icon { flex-shrink: 0; }
+.service-footer { display: flex; flex-direction: column; margin-top: auto; }
+.service-footer span { color: var(--white-soft); font-size: 12px; }
+.service-footer strong { color: var(--yellow); font: 400 34px/1 var(--font-title); }
+.logo-sub, .footer-logo small { font-size: 9px; }
+.nav-cta { display: none; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+@media (max-width: 850px) {
+    nav .nav-cta { display: block; color: var(--yellow); }
+    nav { max-height: calc(100dvh - 72px); overflow-y: auto; }
+    .menu-toggle span { transition: transform .2s; }
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
 }
