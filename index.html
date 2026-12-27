@@ -538,11 +538,27 @@
                     <h2>NOSSA <strong>LOCALIZAÇÃO</strong></h2>
                     <p>Conheça o ambiente e veja como chegar.</p>
                 </div>
-                <div class="location-photos">
-                    <img src="images/local-01.webp" alt="Fachada da barbearia" loading="lazy">
-                    <img src="images/local-02.webp" alt="Cadeiras de atendimento" loading="lazy">
-                    <img src="images/local-03.webp" alt="Área de espera" loading="lazy">
+                <div class="slideshow">
+                    <div class="slides">
+                        <img src="images/slideshow-lugar-01.webp" alt="Local da barbearia">
+                        <img src="images/slideshow-lugar-01.webp" alt="Local da barbearia">
+                        <img src="images/hero.jpg" alt="Ambiente da barbearia">
+                    </div>
+                    <button type="button" class="slide-prev" aria-label="Foto anterior">‹</button>
+                    <button type="button" class="slide-next" aria-label="Próxima foto">›</button>
                 </div>
+                <script>
+                    document.querySelectorAll(".slideshow").forEach(box => {
+                        const track = box.querySelector(".slides");
+                        const go = step => {
+                            const total = track.children.length;
+                            const i = (Math.round(track.scrollLeft / track.clientWidth) + step + total) % total;
+                            track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
+                        };
+                        box.querySelector(".slide-prev").onclick = () => go(-1);
+                        box.querySelector(".slide-next").onclick = () => go(1);
+                    });
+                </script>
                 <div class="location-info">
                     <div><h3>Rua Exemplo, 123</h3><p>Centro, São Paulo - SP</p></div>
                     <a href="https://www.google.com/maps/search/?api=1&query=Rua+Exemplo+123+Centro+S%C3%A3o+Paulo+SP" target="_blank" rel="noopener noreferrer" class="button button-primary">ABRIR NO GOOGLE MAPS ↗</a>
@@ -552,8 +568,7 @@
 
 
 
-
-        <!-- =====================================================
+<!-- =====================================================
              ABOUT
              ===================================================== -->
 
