@@ -2635,3 +2635,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--yellow); outlin
 :root[data-theme="light"] .gallery-button .button-outline { border-color: #151515; }
 @media (max-width: 1050px) { .header-container { gap: 16px; } }
 @media (max-width: 850px) { .header-container { gap: 10px; } .theme-toggle { margin-left: auto; } }
+
+/* avaliacoes-escuras */
+:root[data-theme="light"] .review-card { --black: #080808; --white: #f5f5f5; --white-soft: #f5f5f5; --border: #292929; --red: #ffae00; color: var(--white); }
