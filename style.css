@@ -2625,3 +2625,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--yellow); outlin
     .location-map { height: 320px; }
     .location-info { padding: 25px; }
 }
+
+
+/* tema-v1 */
+.theme-toggle { width: 42px; height: 42px; flex-shrink: 0; border: 1px solid var(--border); background: transparent; color: var(--white); font-size: 20px; cursor: pointer; }
+:root[data-theme="light"] { --black: #faf7f2; --black-soft: #f0ebe3; --black-card: #e8e1d6; --white: #151515; --white-soft: #444444; --border: #d5cdc0; --red: #a85400; --red-dark: #8a4500; }
+:root[data-theme="light"] :is(header, .hero, .booking-section, footer) { --black: #080808; --white: #f5f5f5; --white-soft: #f5f5f5; --border: #292929; --red: #ffae00; --red-dark: #ff8800; color: var(--white); }
+:root[data-theme="light"] :is(.featured-service, .banner, .experience-box, .button-primary) { --black: #151515; --white: #ffffff; --white-soft: #ffffff; --yellow: #ffffff; color: #ffffff; }
+:root[data-theme="light"] .gallery-button .button-outline { border-color: #151515; }
+@media (max-width: 1050px) { .header-container { gap: 16px; } }
+@media (max-width: 850px) { .header-container { gap: 10px; } .theme-toggle { margin-left: auto; } }

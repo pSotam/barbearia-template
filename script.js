@@ -22,3 +22,19 @@ document.addEventListener("keydown", e => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+
+/* tema-v1 */
+const themeToggle = document.getElementById("theme-toggle");
+function setTheme(theme) {
+    const light = theme === "light";
+    document.documentElement.dataset.theme = theme;
+    themeToggle.textContent = light ? "☾" : "☀\uFE0E";
+    themeToggle.setAttribute("aria-label", light ? "Ativar tema escuro" : "Ativar tema claro");
+}
+setTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark");
+themeToggle.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+    setTheme(next);
+    try { localStorage.setItem("tema", next); } catch (e) {}
+});
