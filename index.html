@@ -1,1255 +1,278 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <meta
-        name="description"
-        content="Barbearia Prime — cortes, barba e estilo. Agende seu horário."
-    >
-
-    <title>Barbearia Prime | Seu estilo começa aqui</title>
-
-
-    <!-- GOOGLE FONTS -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link
-        rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin
-    >
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
-
-
-    <!-- CSS -->
-
-    <link
-        rel="stylesheet"
-        href="style.css?v=7"
-    >
-
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23d6a419'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%23080808'>P</text></svg>">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Barbearia Prime">
-    <meta property="og:description" content="Cortes, barba e estilo. Agende seu horário.">
-    <meta property="og:image" content="images/hero.jpg">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BarberShop","name":"Barbearia Prime",
-     "telephone":"+55-11-99999-9999",
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barbearia Prime — cortes, barba e estilo. Agende seu horário.">
+  <title>Barbearia Prime | Seu estilo começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23d6a419'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%23080808'>P</text></svg>">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Barbearia Prime">
+  <meta property="og:description" content="Cortes, barba e estilo. Agende seu horário.">
+  <meta property="og:image" content="images/hero.jpg">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"BarberShop","name":"Barbearia Prime","telephone":"+55-11-99999-9999",
      "address":{"@type":"PostalAddress","streetAddress":"Rua Exemplo, 123","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},
      "openingHours":"Tu-Sa 09:00-20:00"}
-    </script>
-    <script>
-        try { if (localStorage.getItem("tema") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
-    </script>
+  </script>
+  <script>
+    try { if (localStorage.getItem("tema") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+  </script>
 </head>
-
-
 <body>
+  <!-- CABEÇALHO -->
+  <header id="header">
+    <div class="container header-container">
+      <a href="#home" class="logo"><span class="logo-main">PRIME</span><span class="logo-sub">BARBEARIA</span></a>
+      <nav id="nav">
+        <a href="#home">Início</a>
+        <a href="#services">Serviços</a>
+        <a href="#location">Local</a>
+        <a href="#about">Sobre</a>
+        <a href="#gallery">Galeria</a>
+        <a href="#reviews">Avaliações</a>
+        <a href="#contact">Contato</a>
+        <a href="#booking" class="nav-cta">Agendar horário</a>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle"></button>
+      <a href="#booking" class="header-button">AGENDAR</a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
 
-
-    <!-- =====================================================
-         HEADER
-         ===================================================== -->
-
-    <header id="header">
-
-        <div class="container header-container">
-
-
-            <!-- LOGO -->
-
-            <a
-                href="#home"
-                class="logo"
-            >
-
-                <span class="logo-main">
-                    PRIME
-                </span>
-
-                <span class="logo-sub">
-                    BARBEARIA
-                </span>
-
-            </a>
-
-
-            <!-- MENU -->
-
-            <nav id="nav">
-
-                <a href="#home">
-                    Início
-                </a>
-
-                <a href="#services">
-                    Serviços
-                </a>
-                <a href="#location">Local</a>
-
-                <a href="#about">
-                    Sobre
-                </a>
-
-                <a href="#gallery">
-                    Galeria
-                </a>
-
-                <a href="#reviews">
-                    Avaliações
-                </a>
-                <a href="#contact">
-                    Contato
-                </a>
-
-                <a href="#booking" class="nav-cta">Agendar horário</a>
-            </nav>
-
-
-            <button type="button" class="theme-toggle" id="theme-toggle"></button>
-
-            <!-- HEADER BUTTON -->
-
-            <a
-                href="#booking"
-                class="header-button"
-            >
-                AGENDAR
-            </a>
-
-
-            <!-- MOBILE BUTTON -->
-
-            <button
-                class="menu-toggle"
-                id="menu-toggle"
-                type="button"
-                aria-label="Abrir menu"
-                aria-expanded="false"
-            >
-
-                <span></span>
-                <span></span>
-                <span></span>
-
-            </button>
-
-
+  <main>
+    <!-- TOPO -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow"><span></span> BARBEARIA • ESTILO • ATITUDE</p>
+          <h1>SEU VISUAL <strong>COMEÇA AQUI.</strong></h1>
+          <p class="hero-description">Mais do que um corte. Uma experiência feita para quem valoriza estilo, cuidado e atitude.</p>
+          <div class="hero-buttons">
+            <a href="#booking" class="button button-primary">AGENDAR HORÁRIO <span>→</span></a>
+            <a href="#services" class="button button-outline">VER SERVIÇOS</a>
+          </div>
+          <div class="hero-info">
+            <div><strong>+500</strong><span>CLIENTES</span></div>
+            <div><strong>4.9</strong><span>AVALIAÇÃO</span></div>
+            <div><strong>5+</strong><span>ANOS</span></div>
+          </div>
         </div>
-
-    </header>
-
-
-
-    <main>
-
-
-        <!-- =====================================================
-             HERO
-             ===================================================== -->
-
-        <section
-            id="home"
-            class="hero"
-        >
-
-            <div class="hero-overlay"></div>
-
-
-            <div class="container hero-container">
-
-
-                <div class="hero-content">
-
-
-                    <p class="hero-eyebrow">
-
-                        <span></span>
-
-                        BARBEARIA • ESTILO • ATITUDE
-
-                    </p>
-
-
-                    <h1>
-
-                        SEU VISUAL
-
-                        <strong>
-                            COMEÇA AQUI.
-                        </strong>
-
-                    </h1>
-
-
-                    <p class="hero-description">
-
-                        Mais do que um corte.
-                        Uma experiência feita para quem
-                        valoriza estilo, cuidado e atitude.
-
-                    </p>
-
-
-                    <div class="hero-buttons">
-
-                        <a
-                            href="#booking"
-                            class="button button-primary"
-                        >
-                            AGENDAR HORÁRIO
-                            <span>→</span>
-                        </a>
-
-
-                        <a
-                            href="#services"
-                            class="button button-outline"
-                        >
-                            VER SERVIÇOS
-                        </a>
-
-                    </div>
-
-
-                    <div class="hero-info">
-
-
-                        <div>
-
-                            <strong>
-                                +500
-                            </strong>
-
-                            <span>
-                                CLIENTES
-                            </span>
-
-                        </div>
-
-
-                        <div>
-
-                            <strong>
-                                4.9
-                            </strong>
-
-                            <span>
-                                AVALIAÇÃO
-                            </span>
-
-                        </div>
-
-
-                        <div>
-
-                            <strong>
-                                5+
-                            </strong>
-
-                            <span>
-                                ANOS
-                            </span>
-
-                        </div>
-
-
-                    </div>
-
-
-                </div>
-
-
-            </div>
-
-
-            <a
-                href="#services"
-                class="scroll-indicator"
-            >
-
-                <span>
-                    ROLE PARA BAIXO
-                </span>
-
-                <i></i>
-
-            </a>
-
-
-        </section>
-
-
-
-        <!-- =====================================================
-             SERVICES
-             ===================================================== -->
-
-        <section
-            id="services"
-            class="section services-section"
-        >
-
-            <div class="container">
-
-
-                <div class="section-heading">
-
-                    <span class="section-tag">
-                        O QUE FAZEMOS
-                    </span>
-
-                    <h2>
-
-                        NOSSOS
-
-                        <strong>
-                            SERVIÇOS
-                        </strong>
-
-                    </h2>
-
-                    <p>
-
-                        Escolha o serviço ideal para você
-                        e deixe o resto por nossa conta.
-
-                    </p>
-
-                </div>
-
-
-                <div class="services-grid">
-
-
-                    <!-- CORTE -->
-
-                    <article class="service-card">
-
-                        <div class="service-number">
-                            01
-                        </div>
-
-
-                        <div class="service-icon">
-                            ✂
-                        </div>
-
-
-                        <div class="service-content">
-
-                            <h3>
-                                Corte
-                            </h3>
-
-                            <p>
-                                Corte personalizado para combinar
-                                com seu estilo e formato de rosto.
-                            </p>
-
-                        </div>
-
-
-                        <!--
-                            O preço agora faz parte do fluxo normal
-                            do card e não fica mais sobre o texto.
-                        -->
-
-                        <div
-                            class="service-footer"
-                        >
-
-                            <span>
-                                A partir de
-                            </span>
-
-                            <strong>
-                                R$ 45
-                            </strong>
-
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- BARBA -->
-
-                    <article class="service-card">
-
-                        <div class="service-number">
-                            02
-                        </div>
-
-
-                        <div class="service-icon">
-                            ✦
-                        </div>
-
-
-                        <div class="service-content">
-
-                            <h3>
-                                Barba
-                            </h3>
-
-                            <p>
-                                Modelagem, acabamento e cuidado
-                                para uma barba bem definida.
-                            </p>
-
-                        </div>
-
-
-                        <div
-                            class="service-footer"
-                        >
-
-                            <span>
-                                A partir de
-                            </span>
-
-                            <strong>
-                                R$ 35
-                            </strong>
-
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- CORTE + BARBA -->
-
-                    <article class="service-card featured-service">
-
-                        <span class="popular-tag">
-                            MAIS PEDIDO
-                        </span>
-
-
-                        <div class="service-number">
-                            03
-                        </div>
-
-
-                        <div class="service-icon">
-                            ★
-                        </div>
-
-
-                        <div class="service-content">
-
-                            <h3>
-                                Corte + Barba
-                            </h3>
-
-                            <p>
-                                O combo completo para renovar
-                                completamente o seu visual.
-                            </p>
-
-                        </div>
-
-
-                        <div
-                            class="service-footer"
-                        >
-
-                            <span>
-                                A partir de
-                            </span>
-
-                            <strong>
-                                R$ 70
-                            </strong>
-
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- ACABAMENTO -->
-
-                    <article class="service-card">
-
-                        <div class="service-number">
-                            04
-                        </div>
-
-
-                        <div class="service-icon">
-                            +
-                        </div>
-
-
-                        <div class="service-content">
-
-                            <h3>
-                                Acabamento
-                            </h3>
-
-                            <p>
-                                Pezinho, contorno e detalhes
-                                para manter seu corte em dia.
-                            </p>
-
-                        </div>
-
-
-                        <div
-                            class="service-footer"
-                        >
-
-                            <span>
-                                A partir de
-                            </span>
-
-                            <strong>
-                                R$ 20
-                            </strong>
-
-                        </div>
-
-                    </article>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section id="location" class="section location-section">
-            <div class="container">
-                <div class="section-heading">
-                    <span class="section-tag">NOSSO ESPAÇO</span>
-                    <h2>NOSSA <strong>LOCALIZAÇÃO</strong></h2>
-                    <p>Conheça o ambiente e veja como chegar.</p>
-                </div>
-                <iframe class="location-map" title="Mapa da Barbearia Prime"
-                    src="https://www.google.com/maps?q=Rua+Exemplo+123+Centro+S%C3%A3o+Paulo+SP&output=embed"
-                    loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-                <div class="location-info">
-                    <div><h3>Rua Exemplo, 123</h3><p>Centro, São Paulo - SP</p></div>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Rua+Exemplo+123+Centro+S%C3%A3o+Paulo+SP" target="_blank" rel="noopener noreferrer" class="button button-primary">ABRIR NO GOOGLE MAPS ↗</a>
-                </div>
-            </div>
-        </section>
-
-
-
-<!-- =====================================================
-             ABOUT
-             ===================================================== -->
-
-        <section
-            id="about"
-            class="section about-section"
-        >
-
-            <div class="container about-container">
-
-
-                <div class="about-images">
-
-
-                    <div class="about-image-main">
-
-                        <img
-                            src="images/barbeiro.webp"
-                            alt="Barbeiro trabalhando"
-                        >
-
-                    </div>
-
-
-                    <div class="about-image-small">
-
-                        <img
-                            src="images/barbearia-interior.webp"
-                            alt="Interior da barbearia"
-                        >
-
-                    </div>
-
-
-                    <div class="experience-box">
-
-                        <strong>
-                            05
-                        </strong>
-
-                        <span>
-                            ANOS DE<br>
-                            EXPERIÊNCIA
-                        </span>
-
-                    </div>
-
-
-                </div>
-
-
-
-                <div class="about-content">
-
-                    <span class="section-tag">
-                        QUEM SOMOS
-                    </span>
-
-                    <h2>
-
-                        NÃO É APENAS
-
-                        <strong>
-                            UM CORTE.
-                        </strong>
-
-                    </h2>
-
-
-                    <p>
-
-                        A Barbearia Prime nasceu para oferecer
-                        mais do que um simples serviço.
-                        Criamos um espaço onde cada cliente
-                        recebe atenção aos detalhes.
-
-                    </p>
-
-
-                    <p>
-
-                        Aqui, cada corte é pensado de acordo
-                        com seu estilo. Nosso objetivo é simples:
-                        fazer você sair da cadeira se sentindo
-                        melhor do que quando entrou.
-
-                    </p>
-
-
-                    <div class="about-features">
-
-
-                        <div>
-
-                            <span>
-                                ✓
-                            </span>
-
-                            <p>
-                                Profissionais experientes
-                            </p>
-
-                        </div>
-
-
-                        <div>
-
-                            <span>
-                                ✓
-                            </span>
-
-                            <p>
-                                Atendimento personalizado
-                            </p>
-
-                        </div>
-
-
-                        <div>
-
-                            <span>
-                                ✓
-                            </span>
-
-                            <p>
-                                Ambiente confortável
-                            </p>
-
-                        </div>
-
-
-                    </div>
-
-
-                    <a
-                        href="#booking"
-                        class="text-link"
-                    >
-
-                        MARQUE SEU HORÁRIO
-
-                        <span>
-                            →
-                        </span>
-
-                    </a>
-
-
-                </div>
-
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             BANNER
-             ===================================================== -->
-
-        <section class="banner">
-
-            <div class="container banner-container">
-
-                <p>
-                    ESTILO NÃO SE EXPLICA.
-                </p>
-
-                <strong>
-                    SE MOSTRA.
-                </strong>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             GALLERY
-             ===================================================== -->
-
-        <section
-            id="gallery"
-            class="section gallery-section"
-        >
-
-            <div class="container">
-
-
-                <div class="section-heading">
-
-                    <span class="section-tag">
-                        NOSSO TRABALHO
-                    </span>
-
-                    <h2>
-
-                        CORTES QUE
-
-                        <strong>
-                            FALAM POR SI.
-                        </strong>
-
-                    </h2>
-
-                </div>
-
-
-                <div class="gallery-grid">
-
-
-                    <div class="gallery-item gallery-large">
-
-                        <img
-                            src="images/corte-01.webp"
-                            alt="Corte masculino"
-                            loading="lazy"
-                        >
-
-                    </div>
-
-
-                    <div class="gallery-item">
-
-                        <img
-                            src="images/corte-02.webp"
-                            alt="Corte degradê"
-                            loading="lazy"
-                        >
-
-                    </div>
-
-
-                    <div class="gallery-item">
-
-                        <img
-                            src="images/corte-03.webp"
-                            alt="Corte masculino moderno"
-                            loading="lazy"
-                        >
-
-                    </div>
-
-
-                    <div class="gallery-item">
-
-                        <img
-                            src="images/corte-04.webp"
-                            alt="Barba"
-                            loading="lazy"
-                        >
-
-                    </div>
-
-
-                    <div class="gallery-item">
-
-                        <img
-                            src="images/corte-05.webp"
-                            alt="Cliente da barbearia"
-                            loading="lazy"
-                        >
-
-                    </div>
-
-
-                </div>
-
-
-                <div class="gallery-button">
-
-                    <a
-                        href="#"
-                        class="button button-outline"
-                    >
-
-                        VER MAIS NO INSTAGRAM
-
-                        <span>
-                            ↗
-                        </span>
-
-                    </a>
-
-                </div>
-
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             REVIEWS
-             ===================================================== -->
-
-        <section
-            id="reviews"
-            class="section reviews-section"
-        >
-
-            <div class="container">
-
-
-                <div class="section-heading">
-
-                    <span class="section-tag">
-                        AVALIAÇÕES
-                    </span>
-
-                    <h2>
-
-                        QUEM VEM,
-
-                        <strong>
-                            RECOMENDA.
-                        </strong>
-
-                    </h2>
-
-                </div>
-
-
-                <div class="reviews-grid">
-
-
-                    <article class="review-card">
-
-                        <div class="review-stars">
-                            ★★★★★
-                        </div>
-
-                        <p>
-                            "Atendimento excelente.
-                            O barbeiro entendeu exatamente
-                            o que eu queria e o resultado
-                            ficou muito bom."
-                        </p>
-
-
-                        <div class="review-author">
-
-                            <div class="author-photo">
-                                J
-                            </div>
-
-                            <div>
-
-                                <strong>
-                                    João Pedro
-                                </strong>
-
-                                <span>
-                                    Cliente
-                                </span>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-
-                    <article class="review-card">
-
-                        <div class="review-stars">
-                            ★★★★★
-                        </div>
-
-                        <p>
-                            "Ambiente muito bom,
-                            atendimento profissional
-                            e corte impecável.
-                            Já virei cliente."
-                        </p>
-
-
-                        <div class="review-author">
-
-                            <div class="author-photo">
-                                R
-                            </div>
-
-                            <div>
-
-                                <strong>
-                                    Rafael Souza
-                                </strong>
-
-                                <span>
-                                    Cliente
-                                </span>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-
-                    <article class="review-card">
-
-                        <div class="review-stars">
-                            ★★★★★
-                        </div>
-
-                        <p>
-                            "Melhor experiência que já tive
-                            em uma barbearia. Dá para perceber
-                            o cuidado com cada detalhe."
-                        </p>
-
-
-                        <div class="review-author">
-
-                            <div class="author-photo">
-                                C
-                            </div>
-
-                            <div>
-
-                                <strong>
-                                    Carlos Henrique
-                                </strong>
-
-                                <span>
-                                    Cliente
-                                </span>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             BOOKING
-             ===================================================== -->
-
-        <section
-            id="booking"
-            class="booking-section"
-        >
-
-            <div class="container booking-container">
-
-
-                <span class="section-tag">
-                    AGENDE AGORA
-                </span>
-
-
-                <h2>
-
-                    PRONTO PARA
-
-                    <strong>
-                        MUDAR O VISUAL?
-                    </strong>
-
-                </h2>
-
-
-                <p>
-
-                    Escolha seu horário e venha viver
-                    a experiência da Barbearia Prime.
-
-                </p>
-
-
-                <a
-                    href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="button button-yellow"
-                >
-
-                    AGENDAR PELO WHATSAPP
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             CONTACT
-             ===================================================== -->
-
-<section
-            id="contact"
-            class="section contact-section"
-        >
-
-            <div class="container">
-
-
-                <div class="section-heading">
-
-                    <span class="section-tag">
-                        ENCONTRE A GENTE
-                    </span>
-
-                    <h2>
-
-                        VEM TOMAR
-
-                        <strong>
-                            UM CAFÉ COM A GENTE.
-                        </strong>
-
-                    </h2>
-
-                </div>
-
-
-                <div class="contact-grid">
-
-
-                    <!-- ENDEREÇO -->
-
-                    <div class="contact-card">
-
-                        <span class="contact-label">
-                            ENDEREÇO
-                        </span>
-
-                        <h3>
-                            Rua Exemplo, 123
-                        </h3>
-
-                        <p>
-                            Centro<br>
-                            São Paulo - SP
-                        </p>
-
-
-                        <a
-                            href="#"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            ABRIR NO MAPA ↗
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- HORÁRIOS -->
-
-                    <div class="contact-card">
-
-                        <span class="contact-label">
-                            HORÁRIOS
-                        </span>
-
-                        <h3>
-                            TERÇA — SÁBADO
-                        </h3>
-
-                        <p>
-                            09:00 — 20:00<br>
-                            Domingo e segunda: fechado
-                        </p>
-
-                    </div>
-
-
-
-                    <!-- CONTATO -->
-
-                    <div class="contact-card">
-
-                        <span class="contact-label">
-                            CONTATO
-                        </span>
-
-                        <h3>
-                            Fale com a gente
-                        </h3>
-
-                        <p>
-                            (11) 99999-9999<br>
-                            contato@barbeariaprime.com
-                        </p>
-
-
-                        <a
-                            href="#"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            INSTAGRAM ↗
-                        </a>
-
-                    </div>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-    </main>
-
-
-
-    <!-- =====================================================
-         FOOTER
-         ===================================================== -->
-
-    <footer>
-
-        <div class="container footer-container">
-
-
-            <div class="footer-logo">
-
-                <span>
-                    PRIME
-                </span>
-
-                <small>
-                    BARBEARIA
-                </small>
-
-            </div>
-
-
-            <p>
-
-                ©
-                <span id="year"></span>
-                BARBEARIA PRIME.
-                TODOS OS DIREITOS RESERVADOS.
-
-            </p>
-
-
-            <a href="#home">
-                VOLTAR AO TOPO ↑
-            </a>
-
-
+      </div>
+      <a href="#services" class="scroll-indicator"><span>ROLE PARA BAIXO</span><i></i></a>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">O QUE FAZEMOS</span>
+          <h2>NOSSOS <strong>SERVIÇOS</strong></h2>
+          <p>Escolha o serviço ideal para você e deixe o resto por nossa conta.</p>
         </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-number">01</div>
+            <div class="service-icon">✂</div>
+            <div class="service-content">
+              <h3>Corte</h3>
+              <p>Corte personalizado para combinar com seu estilo e formato de rosto.</p>
+            </div>
+            <div class="service-footer"><span>A partir de</span><strong>R$ 45</strong></div>
+          </article>
 
-    </footer>
+          <article class="service-card">
+            <div class="service-number">02</div>
+            <div class="service-icon">✦</div>
+            <div class="service-content">
+              <h3>Barba</h3>
+              <p>Modelagem, acabamento e cuidado para uma barba bem definida.</p>
+            </div>
+            <div class="service-footer"><span>A partir de</span><strong>R$ 35</strong></div>
+          </article>
 
+          <article class="service-card featured-service">
+            <span class="popular-tag">MAIS PEDIDO</span>
+            <div class="service-number">03</div>
+            <div class="service-icon">★</div>
+            <div class="service-content">
+              <h3>Corte + Barba</h3>
+              <p>O combo completo para renovar completamente o seu visual.</p>
+            </div>
+            <div class="service-footer"><span>A partir de</span><strong>R$ 70</strong></div>
+          </article>
 
+          <article class="service-card">
+            <div class="service-number">04</div>
+            <div class="service-icon">+</div>
+            <div class="service-content">
+              <h3>Acabamento</h3>
+              <p>Pezinho, contorno e detalhes para manter seu corte em dia.</p>
+            </div>
+            <div class="service-footer"><span>A partir de</span><strong>R$ 20</strong></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <!-- =====================================================
-         WHATSAPP
-         ===================================================== -->
+    <!-- LOCALIZAÇÃO -->
+    <section id="location" class="section location-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">NOSSO ESPAÇO</span>
+          <h2>NOSSA <strong>LOCALIZAÇÃO</strong></h2>
+          <p>Conheça o ambiente e veja como chegar.</p>
+        </div>
+        <iframe class="location-map" title="Mapa da Barbearia Prime" src="https://www.google.com/maps?q=Rua+Exemplo+123+Centro+S%C3%A3o+Paulo+SP&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div class="location-info">
+          <div><h3>Rua Exemplo, 123</h3><p>Centro, São Paulo - SP</p></div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Exemplo+123+Centro+S%C3%A3o+Paulo+SP" target="_blank" rel="noopener noreferrer" class="button button-primary">ABRIR NO GOOGLE MAPS ↗</a>
+        </div>
+      </div>
+    </section>
 
-    <a
-        href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="whatsapp-button"
-        aria-label="Agendar pelo WhatsApp"
-    ><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1.5-4.5A9 9 0 1 1 21 12z"/></svg></a>
+    <!-- SOBRE -->
+    <section id="about" class="section about-section">
+      <div class="container about-container">
+        <div class="about-images">
+          <div class="about-image-main"><img src="images/barbeiro.webp" alt="Barbeiro trabalhando"></div>
+          <div class="about-image-small"><img src="images/barbearia-interior.webp" alt="Interior da barbearia"></div>
+          <div class="experience-box"><strong>05</strong><span>ANOS DE<br>EXPERIÊNCIA</span></div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">QUEM SOMOS</span>
+          <h2>NÃO É APENAS <strong>UM CORTE.</strong></h2>
+          <p>A Barbearia Prime nasceu para oferecer mais do que um simples serviço. Criamos um espaço onde cada cliente recebe atenção aos detalhes.</p>
+          <p>Aqui, cada corte é pensado de acordo com seu estilo. Nosso objetivo é simples: fazer você sair da cadeira se sentindo melhor do que quando entrou.</p>
+          <div class="about-features">
+          <div><span>✓</span><p>Profissionais experientes</p></div>
+          <div><span>✓</span><p>Atendimento personalizado</p></div>
+          <div><span>✓</span><p>Ambiente confortável</p></div>
+          </div>
+          <a href="#booking" class="text-link">MARQUE SEU HORÁRIO <span>→</span></a>
+        </div>
+      </div>
+    </section>
 
+    <!-- FAIXA -->
+    <section class="banner">
+      <div class="container banner-container"><p>ESTILO NÃO SE EXPLICA.</p><strong>SE MOSTRA.</strong></div>
+    </section>
 
+    <!-- GALERIA -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">NOSSO TRABALHO</span>
+          <h2>CORTES QUE <strong>FALAM POR SI.</strong></h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-large"><img src="images/corte-01.webp" alt="Corte masculino" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/corte-02.webp" alt="Corte degradê" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/corte-03.webp" alt="Corte masculino moderno" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/corte-04.webp" alt="Barba" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/corte-05.webp" alt="Cliente da barbearia" loading="lazy"></div>
+        </div>
+        <div class="gallery-button"><a href="#" class="button button-outline">VER MAIS NO INSTAGRAM <span>↗</span></a></div>
+      </div>
+    </section>
 
-    <!-- JAVASCRIPT -->
+    <!-- AVALIAÇÕES -->
+    <section id="reviews" class="section reviews-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">AVALIAÇÕES</span>
+          <h2>QUEM VEM, <strong>RECOMENDA.</strong></h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Atendimento excelente. O barbeiro entendeu exatamente o que eu queria e o resultado ficou muito bom."</p>
+            <div class="review-author">
+              <div class="author-photo">J</div>
+              <div><strong>João Pedro</strong><span>Cliente</span></div>
+            </div>
+          </article>
 
-    <script src="script.js?v=3"></script>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Ambiente muito bom, atendimento profissional e corte impecável. Já virei cliente."</p>
+            <div class="review-author">
+              <div class="author-photo">R</div>
+              <div><strong>Rafael Souza</strong><span>Cliente</span></div>
+            </div>
+          </article>
 
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Melhor experiência que já tive em uma barbearia. Dá para perceber o cuidado com cada detalhe."</p>
+            <div class="review-author">
+              <div class="author-photo">C</div>
+              <div><strong>Carlos Henrique</strong><span>Cliente</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <!-- AGENDAMENTO -->
+    <section id="booking" class="booking-section">
+      <div class="container booking-container">
+        <span class="section-tag">AGENDE AGORA</span>
+        <h2>PRONTO PARA <strong>MUDAR O VISUAL?</strong></h2>
+        <p>Escolha seu horário e venha viver a experiência da Barbearia Prime.</p>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="button button-yellow">AGENDAR PELO WHATSAPP <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">ENCONTRE A GENTE</span>
+          <h2>VEM TOMAR <strong>UM CAFÉ COM A GENTE.</strong></h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-label">ENDEREÇO</span>
+            <h3>Rua Exemplo, 123</h3>
+            <p>Centro<br>São Paulo - SP</p>
+            <a href="#" target="_blank" rel="noopener noreferrer">ABRIR NO MAPA ↗</a>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label">HORÁRIOS</span>
+            <h3>TERÇA — SÁBADO</h3>
+            <p>09:00 — 20:00<br>Domingo e segunda: fechado</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label">CONTATO</span>
+            <h3>Fale com a gente</h3>
+            <p>(11) 99999-9999<br>contato@barbeariaprime.com</p>
+            <a href="#" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-logo"><span>PRIME</span><small>BARBEARIA</small></div>
+      <p>© <span id="year"></span> BARBEARIA PRIME. TODOS OS DIREITOS RESERVADOS.</p>
+      <a href="#home">VOLTAR AO TOPO ↑</a>
+    </div>
+  </footer>
+
+  <!-- BOTÃO DO WHATSAPP -->
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="whatsapp-button" aria-label="Agendar pelo WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1.5-4.5A9 9 0 1 1 21 12z"/></svg></a>
+
+  <script src="script.js?v=4"></script>
 </body>
-
 </html>
