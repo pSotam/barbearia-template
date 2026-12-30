@@ -2638,3 +2638,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--yellow); outlin
 
 /* avaliacoes-escuras */
 :root[data-theme="light"] .review-card { --black: #080808; --white: #f5f5f5; --white-soft: #f5f5f5; --border: #292929; --red: #ffae00; color: var(--white); }
+
+/* animacoes-v1 */
+.review-card { transition: translate .25s, border-color .25s; }
+@media (hover: hover) { .review-card:hover { translate: 0 -8px; border-color: var(--red); } }

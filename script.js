@@ -38,3 +38,20 @@ themeToggle.addEventListener("click", () => {
     setTheme(next);
     try { localStorage.setItem("tema", next); } catch (e) {}
 });
+
+/* animacoes-v1 */
+(function animar() {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+    const subir = [{ opacity: 0, translate: "0 40px" }, { opacity: 1, translate: "0 0" }];
+    const opcoes = atraso => ({ duration: 700, delay: atraso, easing: "ease-out", fill: "backwards" });
+    document.querySelectorAll(".hero-content > *").forEach((el, i) => el.animate(subir, opcoes(i * 120)));
+    const observador = new IntersectionObserver(entradas => {
+      entradas.filter(e => e.isIntersecting).forEach((e, i) => {
+        observador.unobserve(e.target);
+        e.target.animate(subir, opcoes(i * 150));
+        const estrelas = e.target.querySelector(".review-stars");
+        if (estrelas) estrelas.animate([{ clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0 0 0)" }], { duration: 900, delay: i * 150 + 500, fill: "backwards" });
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".section-heading, .service-card, .gallery-item, .review-card, .contact-card").forEach(el => observador.observe(el));
+  })();
